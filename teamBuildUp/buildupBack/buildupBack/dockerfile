@@ -1,0 +1,19 @@
+FROM eclipse-temurin:21-jdk
+
+WORKDIR /app
+
+COPY gradle gradle
+COPY build.gradle settings.gradle gradlew ./
+# src는 볼륨으로 마운트할 예정
+
+RUN chmod +x ./gradlew
+RUN ./gradlew dependencies
+
+EXPOSE 8080
+
+# # Default profile is 'dev' but can be overridden via environment variable
+# ENV SPRING_PROFILES_ACTIVE=dev
+
+
+# Gradle 데몬 비활성화 - 캐싱 문제 방지
+CMD ["./gradlew", "bootRun"]

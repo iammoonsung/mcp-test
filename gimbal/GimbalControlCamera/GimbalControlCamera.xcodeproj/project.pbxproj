@@ -1,0 +1,627 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		091E9D1F2C687542000CA793 /* GimbalControlCameraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D1E2C687542000CA793 /* GimbalControlCameraApp.swift */; };
+		091E9D212C687542000CA793 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D202C687542000CA793 /* ContentView.swift */; };
+		091E9D232C687543000CA793 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 091E9D222C687543000CA793 /* Assets.xcassets */; };
+		091E9D262C687543000CA793 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 091E9D252C687543000CA793 /* Preview Assets.xcassets */; };
+		091E9D302C687543000CA793 /* GimbalControlCameraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D2F2C687543000CA793 /* GimbalControlCameraTests.swift */; };
+		091E9D3A2C687543000CA793 /* GimbalControlCameraUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D392C687543000CA793 /* GimbalControlCameraUITests.swift */; };
+		091E9D3C2C687544000CA793 /* GimbalControlCameraUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D3B2C687544000CA793 /* GimbalControlCameraUITestsLaunchTests.swift */; };
+		091E9D4A2C688843000CA793 /* VideoContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D492C688843000CA793 /* VideoContentView.swift */; };
+		091E9D4C2C68885A000CA793 /* VideoContentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D4B2C68885A000CA793 /* VideoContentViewModel.swift */; };
+		091E9D4E2C688892000CA793 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D4D2C688892000CA793 /* GalleryView.swift */; };
+		091E9D502C6888A3000CA793 /* SettingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D4F2C6888A3000CA793 /* SettingView.swift */; };
+		091E9D522C688A16000CA793 /* Package.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9D512C688A16000CA793 /* Package.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		091E9D2C2C687543000CA793 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 091E9D132C687542000CA793 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 091E9D1A2C687542000CA793;
+			remoteInfo = GimbalControlCamera;
+		};
+		091E9D362C687543000CA793 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 091E9D132C687542000CA793 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 091E9D1A2C687542000CA793;
+			remoteInfo = GimbalControlCamera;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		091E9D1B2C687542000CA793 /* GimbalControlCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GimbalControlCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9D1E2C687542000CA793 /* GimbalControlCameraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GimbalControlCameraApp.swift; sourceTree = "<group>"; };
+		091E9D202C687542000CA793 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		091E9D222C687543000CA793 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		091E9D252C687543000CA793 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		091E9D2B2C687543000CA793 /* GimbalControlCameraTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GimbalControlCameraTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9D2F2C687543000CA793 /* GimbalControlCameraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GimbalControlCameraTests.swift; sourceTree = "<group>"; };
+		091E9D352C687543000CA793 /* GimbalControlCameraUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GimbalControlCameraUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9D392C687543000CA793 /* GimbalControlCameraUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GimbalControlCameraUITests.swift; sourceTree = "<group>"; };
+		091E9D3B2C687544000CA793 /* GimbalControlCameraUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GimbalControlCameraUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		091E9D492C688843000CA793 /* VideoContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoContentView.swift; sourceTree = "<group>"; };
+		091E9D4B2C68885A000CA793 /* VideoContentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoContentViewModel.swift; sourceTree = "<group>"; };
+		091E9D4D2C688892000CA793 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		091E9D4F2C6888A3000CA793 /* SettingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingView.swift; sourceTree = "<group>"; };
+		091E9D512C688A16000CA793 /* Package.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Package.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		091E9D182C687542000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D282C687543000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D322C687543000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		091E9D122C687542000CA793 = {
+			isa = PBXGroup;
+			children = (
+				091E9D512C688A16000CA793 /* Package.swift */,
+				091E9D1D2C687542000CA793 /* GimbalControlCamera */,
+				091E9D2E2C687543000CA793 /* GimbalControlCameraTests */,
+				091E9D382C687543000CA793 /* GimbalControlCameraUITests */,
+				091E9D1C2C687542000CA793 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		091E9D1C2C687542000CA793 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				091E9D1B2C687542000CA793 /* GimbalControlCamera.app */,
+				091E9D2B2C687543000CA793 /* GimbalControlCameraTests.xctest */,
+				091E9D352C687543000CA793 /* GimbalControlCameraUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		091E9D1D2C687542000CA793 /* GimbalControlCamera */ = {
+			isa = PBXGroup;
+			children = (
+				091E9D1E2C687542000CA793 /* GimbalControlCameraApp.swift */,
+				091E9D492C688843000CA793 /* VideoContentView.swift */,
+				091E9D4B2C68885A000CA793 /* VideoContentViewModel.swift */,
+				091E9D4D2C688892000CA793 /* GalleryView.swift */,
+				091E9D4F2C6888A3000CA793 /* SettingView.swift */,
+				091E9D222C687543000CA793 /* Assets.xcassets */,
+				091E9D202C687542000CA793 /* ContentView.swift */,
+				091E9D242C687543000CA793 /* Preview Content */,
+			);
+			path = GimbalControlCamera;
+			sourceTree = "<group>";
+		};
+		091E9D242C687543000CA793 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				091E9D252C687543000CA793 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		091E9D2E2C687543000CA793 /* GimbalControlCameraTests */ = {
+			isa = PBXGroup;
+			children = (
+				091E9D2F2C687543000CA793 /* GimbalControlCameraTests.swift */,
+			);
+			path = GimbalControlCameraTests;
+			sourceTree = "<group>";
+		};
+		091E9D382C687543000CA793 /* GimbalControlCameraUITests */ = {
+			isa = PBXGroup;
+			children = (
+				091E9D392C687543000CA793 /* GimbalControlCameraUITests.swift */,
+				091E9D3B2C687544000CA793 /* GimbalControlCameraUITestsLaunchTests.swift */,
+			);
+			path = GimbalControlCameraUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		091E9D1A2C687542000CA793 /* GimbalControlCamera */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9D3F2C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCamera" */;
+			buildPhases = (
+				091E9D172C687542000CA793 /* Sources */,
+				091E9D182C687542000CA793 /* Frameworks */,
+				091E9D192C687542000CA793 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GimbalControlCamera;
+			productName = GimbalControlCamera;
+			productReference = 091E9D1B2C687542000CA793 /* GimbalControlCamera.app */;
+			productType = "com.apple.product-type.application";
+		};
+		091E9D2A2C687543000CA793 /* GimbalControlCameraTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9D422C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCameraTests" */;
+			buildPhases = (
+				091E9D272C687543000CA793 /* Sources */,
+				091E9D282C687543000CA793 /* Frameworks */,
+				091E9D292C687543000CA793 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				091E9D2D2C687543000CA793 /* PBXTargetDependency */,
+			);
+			name = GimbalControlCameraTests;
+			productName = GimbalControlCameraTests;
+			productReference = 091E9D2B2C687543000CA793 /* GimbalControlCameraTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		091E9D342C687543000CA793 /* GimbalControlCameraUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9D452C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCameraUITests" */;
+			buildPhases = (
+				091E9D312C687543000CA793 /* Sources */,
+				091E9D322C687543000CA793 /* Frameworks */,
+				091E9D332C687543000CA793 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				091E9D372C687543000CA793 /* PBXTargetDependency */,
+			);
+			name = GimbalControlCameraUITests;
+			productName = GimbalControlCameraUITests;
+			productReference = 091E9D352C687543000CA793 /* GimbalControlCameraUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		091E9D132C687542000CA793 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					091E9D1A2C687542000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					091E9D2A2C687543000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 091E9D1A2C687542000CA793;
+					};
+					091E9D342C687543000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 091E9D1A2C687542000CA793;
+					};
+				};
+			};
+			buildConfigurationList = 091E9D162C687542000CA793 /* Build configuration list for PBXProject "GimbalControlCamera" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 091E9D122C687542000CA793;
+			packageReferences = (
+				091E9D482C6875CE000CA793 /* XCRemoteSwiftPackageReference "Aespa" */,
+			);
+			productRefGroup = 091E9D1C2C687542000CA793 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				091E9D1A2C687542000CA793 /* GimbalControlCamera */,
+				091E9D2A2C687543000CA793 /* GimbalControlCameraTests */,
+				091E9D342C687543000CA793 /* GimbalControlCameraUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		091E9D192C687542000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9D262C687543000CA793 /* Preview Assets.xcassets in Resources */,
+				091E9D232C687543000CA793 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D292C687543000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D332C687543000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		091E9D172C687542000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9D4C2C68885A000CA793 /* VideoContentViewModel.swift in Sources */,
+				091E9D212C687542000CA793 /* ContentView.swift in Sources */,
+				091E9D4A2C688843000CA793 /* VideoContentView.swift in Sources */,
+				091E9D522C688A16000CA793 /* Package.swift in Sources */,
+				091E9D502C6888A3000CA793 /* SettingView.swift in Sources */,
+				091E9D1F2C687542000CA793 /* GimbalControlCameraApp.swift in Sources */,
+				091E9D4E2C688892000CA793 /* GalleryView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D272C687543000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9D302C687543000CA793 /* GimbalControlCameraTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9D312C687543000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9D3A2C687543000CA793 /* GimbalControlCameraUITests.swift in Sources */,
+				091E9D3C2C687544000CA793 /* GimbalControlCameraUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		091E9D2D2C687543000CA793 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 091E9D1A2C687542000CA793 /* GimbalControlCamera */;
+			targetProxy = 091E9D2C2C687543000CA793 /* PBXContainerItemProxy */;
+		};
+		091E9D372C687543000CA793 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 091E9D1A2C687542000CA793 /* GimbalControlCamera */;
+			targetProxy = 091E9D362C687543000CA793 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		091E9D3D2C687544000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		091E9D3E2C687544000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		091E9D402C687544000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GimbalControlCamera/Preview Content\"";
+				DEVELOPMENT_TEAM = 5K42685V86;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		091E9D412C687544000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"GimbalControlCamera/Preview Content\"";
+				DEVELOPMENT_TEAM = 5K42685V86;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCamera;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		091E9D432C687544000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GimbalControlCamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GimbalControlCamera";
+			};
+			name = Debug;
+		};
+		091E9D442C687544000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCameraTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GimbalControlCamera.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/GimbalControlCamera";
+			};
+			name = Release;
+		};
+		091E9D462C687544000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GimbalControlCamera;
+			};
+			name = Debug;
+		};
+		091E9D472C687544000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = ddp.GimbalControlCameraUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = GimbalControlCamera;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		091E9D162C687542000CA793 /* Build configuration list for PBXProject "GimbalControlCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9D3D2C687544000CA793 /* Debug */,
+				091E9D3E2C687544000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9D3F2C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCamera" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9D402C687544000CA793 /* Debug */,
+				091E9D412C687544000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9D422C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCameraTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9D432C687544000CA793 /* Debug */,
+				091E9D442C687544000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9D452C687544000CA793 /* Build configuration list for PBXNativeTarget "GimbalControlCameraUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9D462C687544000CA793 /* Debug */,
+				091E9D472C687544000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		091E9D482C6875CE000CA793 /* XCRemoteSwiftPackageReference "Aespa" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/enebin/Aespa.git";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 0.5.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+	};
+	rootObject = 091E9D132C687542000CA793 /* Project object */;
+}

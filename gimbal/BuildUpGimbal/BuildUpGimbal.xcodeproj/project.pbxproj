@@ -1,0 +1,771 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		091E9DAF2C781C25000CA793 /* BuildUpGimbalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DAE2C781C25000CA793 /* BuildUpGimbalApp.swift */; };
+		091E9DB12C781C25000CA793 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DB02C781C25000CA793 /* ContentView.swift */; };
+		091E9DB32C781C27000CA793 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 091E9DB22C781C27000CA793 /* Assets.xcassets */; };
+		091E9DB62C781C27000CA793 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 091E9DB52C781C27000CA793 /* Preview Assets.xcassets */; };
+		091E9DC02C781C27000CA793 /* BuildUpGimbalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DBF2C781C27000CA793 /* BuildUpGimbalTests.swift */; };
+		091E9DCA2C781C27000CA793 /* BuildUpGimbalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DC92C781C27000CA793 /* BuildUpGimbalUITests.swift */; };
+		091E9DCC2C781C27000CA793 /* BuildUpGimbalUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DCB2C781C27000CA793 /* BuildUpGimbalUITestsLaunchTests.swift */; };
+		091E9DD92C782492000CA793 /* ContentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DD82C782492000CA793 /* ContentViewModel.swift */; };
+		091E9DDB2C7824D3000CA793 /* VideoError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DDA2C7824D3000CA793 /* VideoError.swift */; };
+		091E9DDD2C7824EE000CA793 /* Preview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DDC2C7824EE000CA793 /* Preview.swift */; };
+		091E9DDF2C78250B000CA793 /* AuthorizationChecker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DDE2C78250B000CA793 /* AuthorizationChecker.swift */; };
+		091E9DE32C7B2488000CA793 /* WebRTCManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091E9DE22C7B2488000CA793 /* WebRTCManager.swift */; };
+		3519FF01D089465C4845887E /* Pods_BuildUpGimbalTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5BE6AF90B05E27A55CD919D0 /* Pods_BuildUpGimbalTests.framework */; };
+		3B0FB2568B36B343E0C01B18 /* Pods_BuildUpGimbal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D409D98B8FEDBA7AA58D346D /* Pods_BuildUpGimbal.framework */; };
+		99DB9EB36A19A69CA2CAAA42 /* Pods_BuildUpGimbal_BuildUpGimbalUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A06584BBA586113EDB2C46EE /* Pods_BuildUpGimbal_BuildUpGimbalUITests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		091E9DBC2C781C27000CA793 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 091E9DA32C781C25000CA793 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 091E9DAA2C781C25000CA793;
+			remoteInfo = BuildUpGimbal;
+		};
+		091E9DC62C781C27000CA793 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 091E9DA32C781C25000CA793 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 091E9DAA2C781C25000CA793;
+			remoteInfo = BuildUpGimbal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		091E9DAB2C781C25000CA793 /* BuildUpGimbal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BuildUpGimbal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9DAE2C781C25000CA793 /* BuildUpGimbalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildUpGimbalApp.swift; sourceTree = "<group>"; };
+		091E9DB02C781C25000CA793 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		091E9DB22C781C27000CA793 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		091E9DB52C781C27000CA793 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		091E9DBB2C781C27000CA793 /* BuildUpGimbalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BuildUpGimbalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9DBF2C781C27000CA793 /* BuildUpGimbalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildUpGimbalTests.swift; sourceTree = "<group>"; };
+		091E9DC52C781C27000CA793 /* BuildUpGimbalUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BuildUpGimbalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		091E9DC92C781C27000CA793 /* BuildUpGimbalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildUpGimbalUITests.swift; sourceTree = "<group>"; };
+		091E9DCB2C781C27000CA793 /* BuildUpGimbalUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuildUpGimbalUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		091E9DD82C782492000CA793 /* ContentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewModel.swift; sourceTree = "<group>"; };
+		091E9DDA2C7824D3000CA793 /* VideoError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoError.swift; sourceTree = "<group>"; };
+		091E9DDC2C7824EE000CA793 /* Preview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preview.swift; sourceTree = "<group>"; };
+		091E9DDE2C78250B000CA793 /* AuthorizationChecker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthorizationChecker.swift; sourceTree = "<group>"; };
+		091E9DE22C7B2488000CA793 /* WebRTCManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebRTCManager.swift; sourceTree = "<group>"; };
+		4A1BED54ED83F9AA1F68C427 /* Pods-BuildUpGimbal.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbal.debug.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbal/Pods-BuildUpGimbal.debug.xcconfig"; sourceTree = "<group>"; };
+		5A48ED3AA85E09F3264C2D5D /* Pods-BuildUpGimbalTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbalTests.release.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbalTests/Pods-BuildUpGimbalTests.release.xcconfig"; sourceTree = "<group>"; };
+		5BE6AF90B05E27A55CD919D0 /* Pods_BuildUpGimbalTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BuildUpGimbalTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		776163AF73A9E8F4454337CB /* Pods-BuildUpGimbal-BuildUpGimbalUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbal-BuildUpGimbalUITests.release.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbal-BuildUpGimbalUITests/Pods-BuildUpGimbal-BuildUpGimbalUITests.release.xcconfig"; sourceTree = "<group>"; };
+		A06584BBA586113EDB2C46EE /* Pods_BuildUpGimbal_BuildUpGimbalUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BuildUpGimbal_BuildUpGimbalUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A7D10557056691EFFD698F88 /* Pods-BuildUpGimbal.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbal.release.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbal/Pods-BuildUpGimbal.release.xcconfig"; sourceTree = "<group>"; };
+		C2A72ED7A5D61286ED1EBF1F /* Pods-BuildUpGimbalTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbalTests.debug.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbalTests/Pods-BuildUpGimbalTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D409D98B8FEDBA7AA58D346D /* Pods_BuildUpGimbal.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BuildUpGimbal.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F3AD9B3A681333C3FE24A68D /* Pods-BuildUpGimbal-BuildUpGimbalUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BuildUpGimbal-BuildUpGimbalUITests.debug.xcconfig"; path = "Target Support Files/Pods-BuildUpGimbal-BuildUpGimbalUITests/Pods-BuildUpGimbal-BuildUpGimbalUITests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		091E9DA82C781C25000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3B0FB2568B36B343E0C01B18 /* Pods_BuildUpGimbal.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DB82C781C27000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3519FF01D089465C4845887E /* Pods_BuildUpGimbalTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DC22C781C27000CA793 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99DB9EB36A19A69CA2CAAA42 /* Pods_BuildUpGimbal_BuildUpGimbalUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		091E9DA22C781C25000CA793 = {
+			isa = PBXGroup;
+			children = (
+				091E9DAD2C781C25000CA793 /* BuildUpGimbal */,
+				091E9DBE2C781C27000CA793 /* BuildUpGimbalTests */,
+				091E9DC82C781C27000CA793 /* BuildUpGimbalUITests */,
+				091E9DAC2C781C25000CA793 /* Products */,
+				493649204242DED8B2D51F15 /* Pods */,
+				83D3AF976DBB1B89BA9CF934 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		091E9DAC2C781C25000CA793 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				091E9DAB2C781C25000CA793 /* BuildUpGimbal.app */,
+				091E9DBB2C781C27000CA793 /* BuildUpGimbalTests.xctest */,
+				091E9DC52C781C27000CA793 /* BuildUpGimbalUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		091E9DAD2C781C25000CA793 /* BuildUpGimbal */ = {
+			isa = PBXGroup;
+			children = (
+				091E9DAE2C781C25000CA793 /* BuildUpGimbalApp.swift */,
+				091E9DB02C781C25000CA793 /* ContentView.swift */,
+				091E9DD82C782492000CA793 /* ContentViewModel.swift */,
+				091E9DDA2C7824D3000CA793 /* VideoError.swift */,
+				091E9DDC2C7824EE000CA793 /* Preview.swift */,
+				091E9DDE2C78250B000CA793 /* AuthorizationChecker.swift */,
+				091E9DB22C781C27000CA793 /* Assets.xcassets */,
+				091E9DB42C781C27000CA793 /* Preview Content */,
+				091E9DE22C7B2488000CA793 /* WebRTCManager.swift */,
+			);
+			path = BuildUpGimbal;
+			sourceTree = "<group>";
+		};
+		091E9DB42C781C27000CA793 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				091E9DB52C781C27000CA793 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		091E9DBE2C781C27000CA793 /* BuildUpGimbalTests */ = {
+			isa = PBXGroup;
+			children = (
+				091E9DBF2C781C27000CA793 /* BuildUpGimbalTests.swift */,
+			);
+			path = BuildUpGimbalTests;
+			sourceTree = "<group>";
+		};
+		091E9DC82C781C27000CA793 /* BuildUpGimbalUITests */ = {
+			isa = PBXGroup;
+			children = (
+				091E9DC92C781C27000CA793 /* BuildUpGimbalUITests.swift */,
+				091E9DCB2C781C27000CA793 /* BuildUpGimbalUITestsLaunchTests.swift */,
+			);
+			path = BuildUpGimbalUITests;
+			sourceTree = "<group>";
+		};
+		493649204242DED8B2D51F15 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4A1BED54ED83F9AA1F68C427 /* Pods-BuildUpGimbal.debug.xcconfig */,
+				A7D10557056691EFFD698F88 /* Pods-BuildUpGimbal.release.xcconfig */,
+				F3AD9B3A681333C3FE24A68D /* Pods-BuildUpGimbal-BuildUpGimbalUITests.debug.xcconfig */,
+				776163AF73A9E8F4454337CB /* Pods-BuildUpGimbal-BuildUpGimbalUITests.release.xcconfig */,
+				C2A72ED7A5D61286ED1EBF1F /* Pods-BuildUpGimbalTests.debug.xcconfig */,
+				5A48ED3AA85E09F3264C2D5D /* Pods-BuildUpGimbalTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		83D3AF976DBB1B89BA9CF934 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D409D98B8FEDBA7AA58D346D /* Pods_BuildUpGimbal.framework */,
+				A06584BBA586113EDB2C46EE /* Pods_BuildUpGimbal_BuildUpGimbalUITests.framework */,
+				5BE6AF90B05E27A55CD919D0 /* Pods_BuildUpGimbalTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		091E9DAA2C781C25000CA793 /* BuildUpGimbal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9DCF2C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbal" */;
+			buildPhases = (
+				DA30B7BDE8C34ED69F919889 /* [CP] Check Pods Manifest.lock */,
+				091E9DA72C781C25000CA793 /* Sources */,
+				091E9DA82C781C25000CA793 /* Frameworks */,
+				091E9DA92C781C25000CA793 /* Resources */,
+				0D2EAAAD376CEEF7EEAF9886 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BuildUpGimbal;
+			productName = BuildUpGimbal;
+			productReference = 091E9DAB2C781C25000CA793 /* BuildUpGimbal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		091E9DBA2C781C27000CA793 /* BuildUpGimbalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9DD22C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbalTests" */;
+			buildPhases = (
+				0BE6E36F7AA1AC070FB9072E /* [CP] Check Pods Manifest.lock */,
+				091E9DB72C781C27000CA793 /* Sources */,
+				091E9DB82C781C27000CA793 /* Frameworks */,
+				091E9DB92C781C27000CA793 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				091E9DBD2C781C27000CA793 /* PBXTargetDependency */,
+			);
+			name = BuildUpGimbalTests;
+			productName = BuildUpGimbalTests;
+			productReference = 091E9DBB2C781C27000CA793 /* BuildUpGimbalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		091E9DC42C781C27000CA793 /* BuildUpGimbalUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 091E9DD52C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbalUITests" */;
+			buildPhases = (
+				91ACAF79B8B26394A9A4B06E /* [CP] Check Pods Manifest.lock */,
+				091E9DC12C781C27000CA793 /* Sources */,
+				091E9DC22C781C27000CA793 /* Frameworks */,
+				091E9DC32C781C27000CA793 /* Resources */,
+				E0E6308ECCBAE0065CB1A550 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				091E9DC72C781C27000CA793 /* PBXTargetDependency */,
+			);
+			name = BuildUpGimbalUITests;
+			productName = BuildUpGimbalUITests;
+			productReference = 091E9DC52C781C27000CA793 /* BuildUpGimbalUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		091E9DA32C781C25000CA793 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					091E9DAA2C781C25000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					091E9DBA2C781C27000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 091E9DAA2C781C25000CA793;
+					};
+					091E9DC42C781C27000CA793 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 091E9DAA2C781C25000CA793;
+					};
+				};
+			};
+			buildConfigurationList = 091E9DA62C781C25000CA793 /* Build configuration list for PBXProject "BuildUpGimbal" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 091E9DA22C781C25000CA793;
+			productRefGroup = 091E9DAC2C781C25000CA793 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				091E9DAA2C781C25000CA793 /* BuildUpGimbal */,
+				091E9DBA2C781C27000CA793 /* BuildUpGimbalTests */,
+				091E9DC42C781C27000CA793 /* BuildUpGimbalUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		091E9DA92C781C25000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9DB62C781C27000CA793 /* Preview Assets.xcassets in Resources */,
+				091E9DB32C781C27000CA793 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DB92C781C27000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DC32C781C27000CA793 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0BE6E36F7AA1AC070FB9072E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BuildUpGimbalTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		0D2EAAAD376CEEF7EEAF9886 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal/Pods-BuildUpGimbal-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal/Pods-BuildUpGimbal-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal/Pods-BuildUpGimbal-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		91ACAF79B8B26394A9A4B06E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BuildUpGimbal-BuildUpGimbalUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DA30B7BDE8C34ED69F919889 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BuildUpGimbal-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E0E6308ECCBAE0065CB1A550 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal-BuildUpGimbalUITests/Pods-BuildUpGimbal-BuildUpGimbalUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal-BuildUpGimbalUITests/Pods-BuildUpGimbal-BuildUpGimbalUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-BuildUpGimbal-BuildUpGimbalUITests/Pods-BuildUpGimbal-BuildUpGimbalUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		091E9DA72C781C25000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9DDB2C7824D3000CA793 /* VideoError.swift in Sources */,
+				091E9DB12C781C25000CA793 /* ContentView.swift in Sources */,
+				091E9DDD2C7824EE000CA793 /* Preview.swift in Sources */,
+				091E9DAF2C781C25000CA793 /* BuildUpGimbalApp.swift in Sources */,
+				091E9DE32C7B2488000CA793 /* WebRTCManager.swift in Sources */,
+				091E9DD92C782492000CA793 /* ContentViewModel.swift in Sources */,
+				091E9DDF2C78250B000CA793 /* AuthorizationChecker.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DB72C781C27000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9DC02C781C27000CA793 /* BuildUpGimbalTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		091E9DC12C781C27000CA793 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				091E9DCC2C781C27000CA793 /* BuildUpGimbalUITestsLaunchTests.swift in Sources */,
+				091E9DCA2C781C27000CA793 /* BuildUpGimbalUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		091E9DBD2C781C27000CA793 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 091E9DAA2C781C25000CA793 /* BuildUpGimbal */;
+			targetProxy = 091E9DBC2C781C27000CA793 /* PBXContainerItemProxy */;
+		};
+		091E9DC72C781C27000CA793 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 091E9DAA2C781C25000CA793 /* BuildUpGimbal */;
+			targetProxy = 091E9DC62C781C27000CA793 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		091E9DCD2C781C27000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		091E9DCE2C781C27000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		091E9DD02C781C27000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4A1BED54ED83F9AA1F68C427 /* Pods-BuildUpGimbal.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BuildUpGimbal/Preview Content\"";
+				DEVELOPMENT_TEAM = 5K42685V86;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "use camera";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "use microphone";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "save photo";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		091E9DD12C781C27000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A7D10557056691EFFD698F88 /* Pods-BuildUpGimbal.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"BuildUpGimbal/Preview Content\"";
+				DEVELOPMENT_TEAM = 5K42685V86;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "use camera";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "use microphone";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "save photo";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		091E9DD32C781C27000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C2A72ED7A5D61286ED1EBF1F /* Pods-BuildUpGimbalTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BuildUpGimbal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BuildUpGimbal";
+			};
+			name = Debug;
+		};
+		091E9DD42C781C27000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A48ED3AA85E09F3264C2D5D /* Pods-BuildUpGimbalTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BuildUpGimbal.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/BuildUpGimbal";
+			};
+			name = Release;
+		};
+		091E9DD62C781C27000CA793 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F3AD9B3A681333C3FE24A68D /* Pods-BuildUpGimbal-BuildUpGimbalUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BuildUpGimbal;
+			};
+			name = Debug;
+		};
+		091E9DD72C781C27000CA793 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 776163AF73A9E8F4454337CB /* Pods-BuildUpGimbal-BuildUpGimbalUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 5K42685V86;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = BuildUp.BuildUpGimbalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = BuildUpGimbal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		091E9DA62C781C25000CA793 /* Build configuration list for PBXProject "BuildUpGimbal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9DCD2C781C27000CA793 /* Debug */,
+				091E9DCE2C781C27000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9DCF2C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9DD02C781C27000CA793 /* Debug */,
+				091E9DD12C781C27000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9DD22C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9DD32C781C27000CA793 /* Debug */,
+				091E9DD42C781C27000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		091E9DD52C781C27000CA793 /* Build configuration list for PBXNativeTarget "BuildUpGimbalUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				091E9DD62C781C27000CA793 /* Debug */,
+				091E9DD72C781C27000CA793 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 091E9DA32C781C25000CA793 /* Project object */;
+}

@@ -1,0 +1,6 @@
+framework module Pods_BuildUpGimbal_BuildUpGimbalUITests {
+  umbrella header "Pods-BuildUpGimbal-BuildUpGimbalUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

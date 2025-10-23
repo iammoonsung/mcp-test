@@ -1,0 +1,44 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on:
+      my-db:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    volumes:
+      - ./src:/app/src
+      - ./build:/app/build
+      - gradle-cache:/root/.gradle
+    container_name: buildupback-app
+    restart: unless-stopped
+
+  my-db:
+    image: mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: qwer1234
+      MYSQL_DATABASE: buildupdb
+      MYSQL_USER: buildup
+      MYSQL_PASSWORD: buildup1234
+    volumes:
+      - ./mysql_data:/var/lib/mysql
+    ports:
+      - 3306:3306
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pqwer1234"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  redis:
+    image: redis
+    ports:
+      - 6379:6379
+
+volumes:
+  mysql-data:
+  redis-data:
+  gradle-cache: 

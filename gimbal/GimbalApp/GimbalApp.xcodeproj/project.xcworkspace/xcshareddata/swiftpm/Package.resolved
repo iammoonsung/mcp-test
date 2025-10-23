@@ -1,0 +1,15 @@
+{
+  "originHash" : "c9b4e97b6388419cba6d51ab984370f336a36daafb454c3ce37fc65d78898b8f",
+  "pins" : [
+    {
+      "identity" : "swiftuicam",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vGebs/SwiftUICam",
+      "state" : {
+        "revision" : "d95c22901616b6fa8075fe5881aa79e7b60b293d",
+        "version" : "1.2.2"
+      }
+    }
+  ],
+  "version" : 3
+}
